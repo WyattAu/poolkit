@@ -47,6 +47,21 @@ jobs:
         env:
           DATABASE_URL: postgres://postgres:postgres@localhost:5432/poolkit_test
 
+  # Pool behavior suites: sqlite fully local (tempdir), postgres against a
+  # container spun up per run via testcontainers (docker preinstalled on
+  # ubuntu-latest runners).
+  integration:
+    name: Integration (sqlite + postgres pools)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: sqlite pool suite
+        run: cargo test --features sqlite --test sqlite_pool
+      - name: postgres pool suite (testcontainers)
+        run: cargo test --features postgres --test postgres_pool
+
   msrv:
     name: MSRV (1.85)
     runs-on: ubuntu-latest
