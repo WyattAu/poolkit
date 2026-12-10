@@ -1,22 +1,9 @@
 # poolkit
 
-> Database connection pooling for Rust: SQLx wrapper with health checks, lazy connections, test containers, and metrics. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> poolkit | WyattAu
 
-## Crates
+## Pages
 
-- [poolkit](https://docs.rs/poolkit): v0.1.3, Database connection pooling for Rust: SQLx wrapper with health checks, lazy connections, test containers, and metrics
+- [home](https://poolkit.wyattau.com/)
 
-## Docs
-
-- [poolkit site](https://poolkit.wyattau.com/)
-- [Source](https://github.com/WyattAu/poolkit)
-- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
-- [Estate tools](https://tools.wyattau.com/)
-
-## Related estate sites
-
-- [actor-kit](https://actor-kit.wyattau.com/): same estate area, Work-stealing OTP runtime.
-- [book-kit](https://book-kit.wyattau.com/): same estate area, Lock-free limit order book.
-- [clock](https://clock.wyattau.com/): same estate area, Publishes chronoshift; clock-kit supersedes it.
-- [clock-kit](https://clock-kit.wyattau.com/): same estate area, Time-source abstraction; overlaps chronoshift.
-- [hw-kit](https://hw-kit.wyattau.com/): same estate area, CPU/NUMA pinning, hugepages.
+Part of the WyattAu estate: https://wyattsnotes.wyattau.com
